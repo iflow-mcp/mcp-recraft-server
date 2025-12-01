@@ -1,6 +1,6 @@
 {
   "type": "commonjs",
-  "name": "@recraft-ai/mcp-recraft-server",
+  "name": "@iflow-mcp/mcp-recraft-server",
   "version": "1.6.5",
   "publishConfig": {
     "access": "public"
